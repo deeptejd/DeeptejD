@@ -25,8 +25,18 @@
 - [*CosmoDex*](https://github.com/DeeptejD/data-hackfest): CosmoDex is an AI-powered data visualizer integrating *NASA’s NEO API* and *Gemini LLM* to gamify celestial data analysis. [*Winner of the Built with Gemini writing challenge on dev.to*](https://dev.to/devteam/congrats-to-the-built-with-google-gemini-writing-challenge-winners-5ej6) & [*Winner of the best UI/UX Project @ MLH Data Hackfest*](https://devpost.com/software/cosmodex).
 - [*ClassFetch*](https://github.com/DeeptejD/ClassFetch): A browser extension that allows bulk downloading files from Google Classroom. Available as a [*GitHub Release*](https://github.com/deeptejd/classfetch/releases/latest) and on the [*Edge Add-on store*](https://microsoftedge.microsoft.com/addons/detail/classfetch/ffmompjmgnnleondhldhdmekfcbjjnii). 
 
+<!-- commit-history -->
 <div align="center">
-  <!-- Technologies I've worked with -->
+  <a href="https://commit-history.com/deeptejd">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://commit-history.com/embed/deeptejd?theme=dark" />
+      <img alt="deeptejd's commit history" src="https://commit-history.com/embed/deeptejd" />
+    </picture>
+  </a>
+</div>
+
+<!-- Technologies I've worked with -->
+<div align="center">
   <br/>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.herokuapp.com?font=Doto&weight=600&size=30&pause=1000&color=F7F7F7&center=true&vCenter=true&width=600&lines=Technologies+I've+worked+with" />
@@ -43,7 +53,7 @@
   </picture>
   -->
 
-  <div align="center">
+  <!-- <div align="center">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=DeeptejD&theme=github_dark" />
       <img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=DeeptejD&theme=nord_bright" />
@@ -53,7 +63,7 @@
     <source media="(prefers-color-scheme: dark)" srcset="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=DeeptejD&theme=github_dark" />
     <img src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=DeeptejD&theme=nord_bright" />
   </picture>
-</div>
+</div> -->
 
   <br/>
   <picture>
